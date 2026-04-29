@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1015333346534",
+    "project_id": "tetrisapp-82536",
+    "storage_bucket": "tetrisapp-82536.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1015333346534:android:e9d150e47f8ae241262f27",
+        "android_client_info": {
+          "package_name": "com.tetris.tetris_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD735W9Sh_SG68UYP1Q0PazXwdlX9oSgd8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
